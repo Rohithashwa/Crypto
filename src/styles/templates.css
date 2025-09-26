@@ -1,0 +1,5 @@
+.dashboard-template{max-width:1200px;margin:20px auto;padding:0 12px}
+.page-body{display:grid;grid-template-columns:2fr 1fr;gap:16px;margin-top:12px}
+.main-col{min-height:400px}
+.side-col{min-height:400px}
+.header-left h1{margin:0}

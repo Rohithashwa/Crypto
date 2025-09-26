@@ -1,0 +1,3 @@
+.controls-row{display:flex;gap:12px;align-items:center;margin-bottom:12px}
+.table-area{margin-top:8px}
+.error-area{padding:12px;background:var(--card);border:1px solid var(--border);border-radius:8px}

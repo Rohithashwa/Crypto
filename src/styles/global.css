@@ -1,0 +1,22 @@
+:root{
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --green: #16c784;
+  --red: #ea3943;
+  --border: #e6e9ee;
+  --shadow: rgba(17,24,39,0.06);
+}
+
+*{box-sizing:border-box}
+body{font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); margin:0; color:#111827}
+a{color:inherit}
+
+/* small utility */
+.small{font-size:12px;color:var(--muted)}
+
+/* page-level layout */
+.page-header{padding:18px 24px;background:var(--card);border-bottom:1px solid var(--border)}
+
+/* error */
+.error{color:var(--red);padding:12px}
